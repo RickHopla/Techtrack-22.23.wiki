@@ -1,1 +1,1 @@
-Welcome to the Techtrack-22.23 wiki!
+Wiki van Rick Joosten
